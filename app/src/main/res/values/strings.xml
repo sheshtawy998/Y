@@ -1,0 +1,30 @@
+<resources>
+    <string name="app_name">تطبيع</string>
+    <string name="app_subtitle">60 يوماً من الانضباط والتطوير الذاتي</string>
+    <string name="end_day_button">إنهاء اليوم</string>
+    <string name="congratulations_title">عظيم!</string>
+    <string name="congratulations_message">أحسنت، يوم منضبط = شخصية أهدى وأقوى</string>
+    
+    <!-- Tasks -->
+    <string name="task_quiet_time">15 دقيقة هدوء بدون موبايل</string>
+    <string name="task_speech_speed">راقب سرعة كلامك</string>
+    <string name="task_pause_before_response">pause قبل الرد</string>
+    <string name="task_no_self_explanation">متشرحش نفسك</string>
+    <string name="task_listen_more">اسمع أكثر</string>
+    <string name="task_exercise">رياضة أو مشي</string>
+    <string name="task_dont_please_everyone">متحاولش تكسب الكل</string>
+
+    <!-- Stats -->
+    <string name="tab_checklist">المهام اليومية</string>
+    <string name="tab_stats">الإحصائيات</string>
+    <string name="stats_commitment_rate">نسبة الالتزام الكلية</string>
+    <string name="stats_completed_days">الأيام المكتملة</string>
+    <string name="stats_best_streak">أفضل التزام متتالي (Streak)</string>
+    <string name="stats_current_streak">الالتزام الحالي</string>
+    <string name="stats_chart_title">تقدمك خلال الـ 60 يوماً</string>
+    <string name="stats_no_data">لا توجد بيانات مسجلة بعد. ابدأ بإنهاء يومك الأول!</string>
+
+    <!-- Notifications -->
+    <string name="notification_title">تطبيع</string>
+    <string name="notification_body">راجع نظامك اليومي</string>
+</resources>
